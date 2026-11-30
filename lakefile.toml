@@ -1,0 +1,6 @@
+name = "path-atsp"
+defaultTargets = ["PathATSP"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "PathATSP"
